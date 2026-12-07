@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transition and Transform</title>
+    <link rel="stylesheet" href="output.css" />
+  </head>
+  <body>
+    <button class="bg-blue-500 p-2 m-10 text-white rounded hover:bg-blue-900">
+      Button 1
+    </button>
+
+    <button
+      class="bg-blue-500 p-2 m-10 text-white rounded hover:bg-blue-900 transition duration-1000"
+    >
+      Button 2
+    </button>
+
+    <button
+      class="bg-blue-500 p-2 m-10 text-white rounded hover:opacity-5 transition duration-1000"
+    >
+      Button 3
+    </button>
+
+    <button
+      class="bg-red-500 p-2 m-10 text-white rounded hover:rotate-45 transition-transform duration-1000"
+    >
+      Button 5
+    </button>
+
+    <button
+      class="bg-red-500 p-2 m-10 text-white rounded hover:scale-150 transition-transform duration-1000"
+    >
+      Button 6
+    </button>
+
+    <button
+      class="bg-red-500 p-2 m-10 text-white rounded hover:scale-x-150 scale-y-100 transition-transform duration-1000"
+    >
+      Button 7
+    </button>
+
+    <img
+      src="daniel.jpg"
+      class="m-20 w-56 hover:rotate-45 hover:scale-125 transition-transform duration-1000"
+      alt=""
+    />
+    <img
+      src="daniel.jpg"
+      class="m-20 w-56 hover:scale-x-125 transition-transform duration-1000"
+      alt=""
+    />
+  </body>
+</html>
