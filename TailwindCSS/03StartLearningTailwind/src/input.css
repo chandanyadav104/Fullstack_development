@@ -116,3 +116,34 @@
     @apply text-blue-400 border-0 hover:underline decoration-blue-500
   }
 }
+
+.custom-box {
+    padding: --spacing(5);
+    margin: --spacing(10);
+    width: --spacing(50);
+    height: --spacing(50);
+    background-color: red;
+}
+
+@theme {
+    --spacing-custom: 50px;
+    --spacing-wrapper: 100px;
+}
+
+.custom-box {
+    padding: theme(--spacing-custom);
+    margin: theme(--spacing-wrapper);
+    background-color: red;
+}
+
+/* @media screen(md) {
+    .custom-box {
+        background-color: blue;
+    }
+} */
+
+/* @media (width >= 900px) {
+  body {
+    @apply bg-amber-400;
+  }
+} */
