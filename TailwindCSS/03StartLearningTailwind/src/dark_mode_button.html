@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./output.css" />
+    <title>Dark Mode Dashboard</title>
+  </head>
+
+  <body
+    class="bg-slate-100 text-slate-900 dark:bg-slate-950 dark:text-white min-h-screen transition-colors duration-300"
+  >
+    <!-- Navbar -->
+    <nav
+      class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800"
+    >
+      <div
+        class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-bold text-indigo-600 dark:text-indigo-400">
+          DevSpace
+        </h1>
+
+        <button
+          id="themeBtn"
+          class="bg-slate-900 text-white dark:bg-white dark:text-slate-900 px-5 py-2 rounded-lg cursor-pointer transition-colors"
+        >
+          🌙 Dark Mode
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-6 py-12">
+      <h2 class="text-3xl font-bold">Welcome Back, Developer!</h2>
+
+      <p class="text-slate-500 dark:text-slate-400 mt-2">
+        Here is an overview of your progress.
+      </p>
+
+      <!-- Dashboard Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+        <!-- Card 1 -->
+        <div
+          class="bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800"
+        >
+          <p class="text-slate-500 dark:text-slate-400">Total Projects</p>
+
+          <h3 class="text-4xl font-bold mt-3">12</h3>
+
+          <p class="text-green-600 dark:text-green-400 mt-3">
+            ↑ 20% this month
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800"
+        >
+          <p class="text-slate-500 dark:text-slate-400">Completed Tasks</p>
+
+          <h3 class="text-4xl font-bold mt-3">48</h3>
+
+          <p class="text-green-600 dark:text-green-400 mt-3">
+            ↑ 15% this month
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800"
+        >
+          <p class="text-slate-500 dark:text-slate-400">Learning Hours</p>
+
+          <h3 class="text-4xl font-bold mt-3">120</h3>
+
+          <p class="text-indigo-600 dark:text-indigo-400 mt-3">
+            Keep learning!
+          </p>
+        </div>
+      </div>
+
+      <!-- Progress Section -->
+      <section
+        class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-slate-200 dark:border-slate-800 mt-8"
+      >
+        <h2 class="text-xl font-semibold">Learning Progress</h2>
+
+        <div class="flex justify-between mt-6 mb-2">
+          <span>Tailwind CSS</span>
+          <span>75%</span>
+        </div>
+
+        <div class="bg-slate-200 dark:bg-slate-700 h-3 rounded-full">
+          <div class="bg-indigo-600 w-3/4 h-full rounded-full"></div>
+        </div>
+
+        <div class="flex justify-between mt-6 mb-2">
+          <span>JavaScript</span>
+          <span>80%</span>
+        </div>
+
+        <div class="bg-slate-200 dark:bg-slate-700 h-3 rounded-full">
+          <div class="bg-green-500 w-4/5 h-full rounded-full"></div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const themeBtn = document.getElementById("themeBtn");
+
+      themeBtn.addEventListener("click", () => {
+   
+        document.documentElement.classList.toggle("dark");
+
+        if (document.documentElement.classList.contains("dark")) {
+          themeBtn.textContent = "☀️ Light Mode";
+        } else {
+          themeBtn.textContent = "🌙 Dark Mode";
+        }
+      });
+    </script>
+  </body>
+</html>

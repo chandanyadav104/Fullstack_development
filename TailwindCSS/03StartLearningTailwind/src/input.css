@@ -1,1 +1,118 @@
 @import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: 700px;
+  --breakpoint-md: 900px;
+  --breakpoint-lg: 1000px;
+  --breakpoint-big: 1300px; /*its called extended breakpoint (custom breakpoint and class is also defined by me not predefined class)*/
+
+  --padding-10: 100px;
+  --padding-1: 50px;
+  --padding-c-50: 50px;
+  --padding-wrapper: 10px;
+
+  --margin-20: 20px;
+  --margin-c-50: 50px;
+
+  --height-1: 50px;
+  --width-1: 50px;
+
+  --size-100: 100px;
+  --size-custom-10: 1000px
+
+} 
+
+/* @theme {
+    --breakpoint-sm: 43.75rem;
+    --breakpoint-md: 56.25rem;
+    --breakpoint-lg: 62.5rem;
+    --breakpoint-big: 81.25rem; 
+} */
+
+/* @custom-variant dark (&:where(.dark, .dark *)); */
+
+
+
+/* @layer base {
+    h1 {
+      font-size: 50px;
+      font-weight: bold;
+    }
+
+    h2 {
+      font-size: 40px;
+      font-weight: 900;
+        
+    }
+
+    p {
+      color: red;
+    }
+
+    body{
+      background-color: floralwhite;
+    }
+} */
+
+
+/* @layer base {
+    h1 {
+        @apply text-4xl font-bold;
+    }
+
+    h2 {
+        @apply text-3xl font-semibold;
+    }
+
+    p {
+        @apply text-gray-600;
+    }
+
+    body {
+        @apply bg-gray-100;
+    }
+   button{
+    @apply border border-amber-500 p-2 rounded m-3 bg-red-600;
+   }
+} */
+
+/* @layer components{
+  .primary-btn{
+    @apply border border-black m-2 p-2 bg-amber-400 rounded hover:bg-orange-600 hover:text-white
+  }
+} */
+
+
+@layer components{
+  .btn{
+    @apply px-5 py-1.5 border rounded
+  }
+  
+  .btn-primary{
+    @apply bg-blue-500 text-white hover:bg-blue-600 focus:border-3 border-blue-400
+  }
+  .btn-secondary{
+    @apply bg-gray-500 text-white hover:bg-gray-600 focus:border-3 border-gray-400
+  }
+  .btn-success{
+    @apply bg-green-500 text-white hover:bg-green-600 focus:border-3 border-green-400
+  }
+  .btn-danger{
+    @apply bg-red-500 text-white hover:bg-red-600 focus:border-3 border-red-400
+  }
+  .btn-warning{
+    @apply bg-yellow-500 hover:bg-yellow-600 focus:border-3 border-yellow-400
+  }
+  .btn-info{
+    @apply bg-cyan-500 text-white hover:bg-cyan-600 focus:border-3 border-cyan-400
+  }
+  .btn-light{
+    @apply bg-gray-200 hover:bg-gray-300 focus:border-3 border-gray-400
+  }
+  .btn-dark{
+    @apply bg-black text-white hover:bg-slate-400 focus:border-3 border-gray-400
+  }
+  .btn-link{
+    @apply text-blue-400 border-0 hover:underline decoration-blue-500
+  }
+}
