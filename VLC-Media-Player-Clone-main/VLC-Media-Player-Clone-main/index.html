@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VLC media player</title>
+    <!-- this style i can use for another web also -->
+    <link rel="stylesheet" href="reset.css">
+    <!-- this style is only for this application -->
+    <link rel="stylesheet" href="style.css">
+    <!-- font awesome cdn link -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- #Header Section -->
+    <header>
+        <div class="title-bar">
+            <img src="./VLC_icon.png" alt="VLC-Logo" class="title-image">
+            <h1 class="title">VLC media player</h1>
+        </div>
+        <div class="menu-bar">
+            <!--*Open Button -->
+            <div class="menu">
+                <div class="menu-btn" id="open">Open</div>
+                <input type="file" class="inputVideo" id="inputvideo">
+            </div>
+            <!-- *Playback Button -->
+            <div class="menu">
+                <div class="menu-btn" id="playback">Playback</div>
+                <ul class="menu-options">
+                    <li id="SpeedUp">SpeedUp</li>
+                    <li id="speedDown">SpeedDown</li>
+                </ul>
+            </div>
+            <!-- *Audio Button -->
+            <div class="menu">
+                <div class="menu-btn" id="audio">Audio</div>
+                <ul class="menu-options">
+                    <li id="volumeUp">Volume Up</li>
+                    <li id="volumeDown">Volume Down</li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <!-- #Main Section -->
+    <main id="main"></main>
+    <div class="toast"></div>
+    <!-- #Footer Section -->
+    <footer class="videoControls" >
+        <div class="controls">
+            <i class="fa-solid fa-play" id="play"></i>
+            <i class="fa-solid fa-pause" id="pause"></i>
+            <i class="fa-solid fa-backward"></i>
+            <i class="fa-solid fa-stop"></i>
+            <i class="fa-solid fa-forward"></i>
+            <i class="fa-solid fa-expand" id="fullScreen"></i>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
